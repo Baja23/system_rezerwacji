@@ -272,6 +272,3 @@ The tests cover creating `User` and `Reservation` objects, the `is_staff` and `i
 - Deleting reservations through the API.
 - Acceptance tests (`class_acceptance_tests.py`).
 
-## Terms of service
-
-The full terms, covering booking, cancellation and data protection (GDPR), are available in the app at `/rules`.
